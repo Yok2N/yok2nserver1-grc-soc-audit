@@ -1,0 +1,7 @@
+Finding_ID,Source,Title,Inherent_Risk,Decision,Control_or_Note,Residual_Risk
+28500,Wazuh SCA,Ensure /tmp is a separate partition,Medium,Accept,Single-root Ubuntu host; repartitioning risks live Docker downtime,Low
+28502,Wazuh SCA,Ensure noexec option set on /tmp partition,Medium,Accept,Compensated via Docker container isolation and monitoring,Low
+28504,Wazuh SCA,Ensure separate partition exists for /var,Low,Accept,Docker stores volumes/images in /var/lib/docker,Low
+28505,Wazuh SCA,Ensure nodev option set on /var partition,Low,Accept,Same Docker storage constraint on /var,Low
+28506,Wazuh SCA,Ensure nosuid option set on /var partition,Low,Accept,Same Docker storage constraint on /var,Low
+28507,Wazuh SCA,Ensure separate partition exists for /var/tmp,Low,Accept,Single-root homelab constraint,Low
